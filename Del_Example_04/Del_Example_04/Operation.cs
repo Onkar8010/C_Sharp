@@ -17,13 +17,22 @@ namespace Del_Example_04
             Console.WriteLine("addition of two number" + (a+b));
         }
 
+        public void Sub(int a, int b)
+        {
+            Console.WriteLine("Substraction of two number" + (a - b));
+        }
 
 
         public void Display()
         {
             MyDelegate del = new MyDelegate(Add);
 
-            del(10,20);
+            del (10,20);
+            MyDelegate del1 = new MyDelegate(Sub);
+
+            del1 (10, 20);
+
+
         }
 
 
