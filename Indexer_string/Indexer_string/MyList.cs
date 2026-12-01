@@ -22,7 +22,7 @@ namespace Indexer_string
             }
             set
             {
-                arr[idx] = value;
+                arr[idx] = value; 
             }
         
         
