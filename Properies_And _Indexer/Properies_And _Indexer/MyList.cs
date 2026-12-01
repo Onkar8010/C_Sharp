@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Properies_And__Indexer
 {
-    public class MyList   //indexer <T> where  T = Person 
+    public class MyList  //indexer <T> where  T = Person 
     {
         private int[] arr;
 

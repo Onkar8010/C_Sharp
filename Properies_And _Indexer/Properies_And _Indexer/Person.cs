@@ -42,10 +42,24 @@ namespace Properies_And__Indexer
                 }
             } 
         }
+
+        public override bool Equals(object? obj)
+        {
+            return obj is Person person &&
+                   name == person.name &&
+                   age == person.age;
+        }
+
+        public override int GetHashCode()
+        {
+            return HashCode.Combine(name, age);
+        }
+
         public override string? ToString()
         {
             return $"person(Name: {Name}, Age: {Age})";
         }
+
 
     }
 }
