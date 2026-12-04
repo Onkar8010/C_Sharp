@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Abstract_Class_Real
 {
-    public class Calculater :AbstractCal, Interface1
+    public class calculater :AbstractCal, ICalculater
     {
         public override int Add(int a,int b)
         {

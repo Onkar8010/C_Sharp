@@ -32,7 +32,6 @@ namespace Del_Example_04
 
             del1 (10, 20);
 
-
         }
 
 

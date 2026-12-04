@@ -6,7 +6,7 @@ namespace Abstract_Class_Real
 {
     internal interface ICalculater
     {
-        private ICalculater calculater; 
+        private ICalculater Calculater; 
 
 
 

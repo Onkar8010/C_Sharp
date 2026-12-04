@@ -6,6 +6,7 @@
         static void Main(string[] args)
         {
             predicateDelegate predicate = Random.IsEven;
+            predicate += Random.IsOdd;
             Console.WriteLine(predicate(12));
 
         }
