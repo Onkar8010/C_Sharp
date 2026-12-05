@@ -4,7 +4,9 @@ using System.Text;
 
 namespace Abstract__Interface_Properties_overrideMethod_inhertance
 {
-    internal interface IEmplo
+    public interface IEmplo
     {
+        void Display();   //interface method
     }
 }
+ 

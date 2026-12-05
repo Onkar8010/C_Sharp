@@ -4,7 +4,15 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            ChildEmployee emp = new ChildEmployee();
+
+            emp.Name = "onkar";
+            emp.Age = 25;
+            emp.Salary = 25000;
+
+
+            emp.Work();   // call override method from child class
+            emp.Display(); // call interface method from parent class
         }
     }
 }
