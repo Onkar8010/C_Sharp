@@ -32,7 +32,7 @@
 
             //}
 
-         var d2 = d1.Where((pair) => pair.Value.Contains("e")).ToList();
+         var d2 = d1.Where((pair) => pair.Value.Contains("e")).ToDictionary();
 
             foreach (var item in d2)
             {
