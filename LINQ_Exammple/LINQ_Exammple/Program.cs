@@ -15,8 +15,6 @@
                 Salary = 40000,
                 Department="IT"
 
-
-
             });
             employees.Add(new Employee()
             {
@@ -27,8 +25,6 @@
                 Email = "Prasad@gmail.com",
                 Salary = 80000,
                 Department = "IT"
-
-
 
             });
 
@@ -43,8 +39,6 @@
                 Salary = 60000,
                 Department = "Admin"
 
-
-
             });
 
             employees.Add(new Employee()
@@ -57,9 +51,8 @@
                 Salary = 70000,
                 Department = "Admin"
 
-
-
             });
+
             //filter by salary
 
             //var filteredList = employees.Where((emp) => emp.Salary >= 50000).ToList();
