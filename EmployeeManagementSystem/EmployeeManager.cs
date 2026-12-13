@@ -67,16 +67,14 @@ namespace EmployeeManagementSystem
 
         public void DeleteEmployee()
         {
-            Console.WriteLine("Enter the employee to get employee: ");
+            Console.WriteLine("Enter the employee id to delete employee: ");
             var employeeid = Convert.ToInt32(Console.ReadLine());
 
             if (employees.ContainsKey(employeeid))
             {
                 employees.Remove(employeeid);
 
-                Console.WriteLine(
-                    $"Employee with ID {employeeid} deleted successfully"
-                );
+                Console.WriteLine( $"Employee with ID {employeeid} deleted successfully");
             }
             else
             {
@@ -88,31 +86,23 @@ namespace EmployeeManagementSystem
 
         public void UpdateEmployee()
         {
-            Console.WriteLine("Enter the employee to get employee: ");
+            Console.WriteLine("Enter the employee id to update employee: ");
             var employeeId = Convert.ToInt32(Console.ReadLine());
 
             if (employees.ContainsKey(employeeId))
             {
                 var employee = employees[employeeId];
 
-                Console.Write(
-                    $"Current Name: {employee.name}. Enter name of the employee: "
-                );
+                Console.Write( $"Current Name: {employee.name}. Enter name of the employee: " );
                 var name = Console.ReadLine();
 
-                Console.Write(
-                    $"Current Age: {employee.age}. Enter age of the employee: "
-                );
+                Console.Write( $"Current Age: {employee.age}. Enter age of the employee: " );
                 var age = Convert.ToInt32(Console.ReadLine());
 
-                Console.Write(
-                    $"Current Email: {employee.email}. Enter email of the employee: "
-                );
+                Console.Write($"Current Email: {employee.email}. Enter email of the employee: ");
                 var email = Console.ReadLine();
 
-                Console.Write(
-                    $"Current Salary: {employee.salary}. Enter salary of the employee: "
-                );
+                Console.Write( $"Current Salary: {employee.salary}. Enter salary of the employee: ");
                 var salary = Convert.ToDecimal(Console.ReadLine());
 
                 employee.name = name;

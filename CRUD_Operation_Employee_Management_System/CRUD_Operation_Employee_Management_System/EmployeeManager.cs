@@ -106,7 +106,7 @@ namespace CRUD_Operation_Employee_Management_System
             }
             else
             {
-                Console.WriteLine($"previous name {} Enter the new name of Employee");
+                Console.WriteLine($"previous name Enter the new name of Employee");
                 var name = Console.ReadLine();
 
                 Console.WriteLine("Enter age of Employee");
